@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #dddcdc;
+}
+
+/* BANNER */
+.banner {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slide 12s infinite;
+}
+
+.slides img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+/* ANIMACIÓN */
+@keyframes slide {
+    0% {margin-left: 0;}
+    33% {margin-left: -100%;}
+    66% {margin-left: -200%;}
+}
+
+/* SECCIONES */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* TARJETAS */
+.contenedor {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+.vegetal { border-top: 5px solid green; }
+.animal { border-top: 5px solid blue; }
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 15px;
+}
+
+.box {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* COMPARACIÓN */
+.comparacion-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.comp {
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.comp.vegetal { background: green; }
+.comp.animal { background: blue; }
+
+/* VIDEO PRO CENTRADO */
+.video {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.video-card {
+    margin: 0 auto;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 750px;
+    width: 100%;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 20px auto 0 auto; /* centra el iframe */
+    width: 100%;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+}
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    padding: 15px;
+}
+
+/* RESPONSIVE  */
+@media (max-width: 768px) {
+    .banner {
+        height: 250px;
+    }
+
+    .banner-texto h1 {
+        font-size: 22px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .video iframe {
+        height: 200px;
+    }
+}
